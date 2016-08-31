@@ -1,0 +1,9 @@
+屏幕截图
+![JButton](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/1.png)
+![JTable](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/2.png)
+![JTree](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/3.png)
+![JList](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/4.png)
+![JComboBox](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/5.png)
+![JProgressBar](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/6.png)
+![Text](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/7.png)
+![JToolip](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/8.png)
