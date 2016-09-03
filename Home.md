@@ -1,1 +1,1 @@
-Welcome to the littleluck wiki!
+[中文帮助手册](http://www.baidu.com)
