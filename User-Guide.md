@@ -8,7 +8,7 @@ JDK提供了透明窗体API, 可以让窗体完全透明，它能轻松实现一
 * .....
 
 | 观感                 | 字体  | 效果  |
-| -------------------- |:-------:| -----:|
+| -------------------- |:---------------:| -----:|
 | WindowsLookAndFell   | Microsoft YaHei | $1600 |
 | MetalLookAndFell     | Microsoft YaHei |   $12 |
 | LuckMetalLookAndFeel | Microsoft YaHei |    $1 |
