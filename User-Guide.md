@@ -9,8 +9,8 @@ JDK提供了透明窗体API, 可以让窗体完全透明，它能轻松实现一
 
 | 观感                 | 字体             | 渲染效果  |
 | :--------------------: |:---------------:| :-----:|
-| WindowsLookAndFell   | Microsoft YaHei | ![](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/9.png)|
-| MetalLookAndFell     | Microsoft YaHei | ![](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/10.png) |
+| WindowsLookAndFeel   | Microsoft YaHei | ![](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/9.png)|
+| MetalLookAndFeel     | Microsoft YaHei | ![](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/10.png) |
 | LuckMetalLookAndFeel | Microsoft YaHei | ![](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/11.png) |
 
 ## 解决方案
