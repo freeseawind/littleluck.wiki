@@ -31,4 +31,4 @@ JDK提供了透明窗体API, 可以让窗体完全透明，它能轻松实现一
 
 *    使用littleluck LookAndFell，优缺点：显示效果和非透明窗体一致,但需要保证子组件是不完全透明。如需要完全不透明的组件且保证字体的渲染，请参照`freeseawind.swing.LuckPanel`的实现方式。
 
-![下一篇]:littleluck目录结构说明
+下一篇：[包结构说明](https://github.com/freeseawind/littleluck/wiki/littleluck%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84)
