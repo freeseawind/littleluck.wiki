@@ -66,7 +66,7 @@ public class DemoRootPaneUI extends LuckRootPaneUI
 }
 ```
 
-1. you must extends [LuckRootPaneUI](#)
+1. you must extends [LuckRootPaneUI](#).
 2. you must overried createUI() method and return which your defined.
 3. if you need to custom drag area not only titlepane overried it.
 4. you must set draw callback like fllowing:
@@ -101,3 +101,4 @@ titlePanel.setBackgroundNP(null);
 // 设置标题栏字体颜色为白色
 titlePanel.setTitleForeground(Color.WHITE);
 ```
+[view source code](#)
