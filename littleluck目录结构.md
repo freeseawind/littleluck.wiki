@@ -14,4 +14,4 @@
 |freeseawind.lf.img|提供用于创建和修改图像的各种类|
 |freeseawind.lf.layout|提供用于布局实现的类|
 |freeseawind.lf.utils|工具类目录|
-|freeseawind.lf.swing|提供和观感无关联的Swing扩展实现类|
+|freeseawind.lf.swing|提供和观感无关的Swing扩展实现类|
