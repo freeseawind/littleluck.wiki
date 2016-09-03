@@ -21,4 +21,9 @@ JDK提供了透明窗体API, 可以让窗体完全透明，它能轻松实现一
 
 2. 如何解决透明窗体字体发虚问题
 
+| 方法                   | 描述  |
+| :-------------------- |:-----|
+| 在Windows平台下使用微软雅黑字体|在LCD显示效果不佳，受字体限制较多|
+| 在应用中加入如下代码：<br/>`System.setProperty("awt.useSystemAAFontSettings", "on");`<br/>`System.setProperty("swing.aatext", "true");`|在LCD显示效果不佳，但不受字体限制|
+|使用littleluck LookAndFell|显示效果和非透明窗体一致,但需要保证子组件是不完全透明。如需要完全不透明的组件且保证字体的渲染，请参照`freeseawind.swing.LuckPanel`的实现方式|
    
