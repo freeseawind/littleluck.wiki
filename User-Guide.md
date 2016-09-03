@@ -14,3 +14,11 @@ JDK提供了透明窗体API, 可以让窗体完全透明，它能轻松实现一
 | LuckMetalLookAndFeel | Microsoft YaHei | ![](https://raw.githubusercontent.com/freeseawind/littleluck/master/screenshots/11.png) |
 
 ## 解决方案
+
+1. 如何解决透明窗体输入法导致白屏问题
+
+   在工程启动前加入如下代码：`System.setProperty("sun.java2d.noddraw", "true");`
+
+2. 如何解决透明窗体字体发虚问题
+
+   
