@@ -12,7 +12,8 @@ BufferedImage img = LuckRes.getImage("popup_border.9.png");
 
 menuCustom.getPopupMenu().setPopupSize(80, 51);
 
-menuCustom.getPopupMenu().setBorder(new LuckNinePatchBorder(new Insets(12, 4, 6, 4), img));
+menuCustom.getPopupMenu().setBorder(
+    new LuckNinePatchBorder(new Insets(12, 4, 6, 4), img));
 
 menuCustom.add(new JMenuItem("open file"));
 
