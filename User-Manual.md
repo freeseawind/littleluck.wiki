@@ -30,4 +30,4 @@
 *    Use the the following code:`System.setProperty("awt.useSystemAAFontSettings", "on");`,avantages and disadvantages: poor effect on the LCD display, but not the font limit.
 *    Use littleluck LookAndFeel,advantages and disadvantages: display and non-transparent forms same, but the need to ensure that sub-assembly is not completely transparent. Such as the need to ensure full and opaque components to render fonts, refer to `freeseawind.swing.LuckPanel` implementation.
 
-[Next：Package Structure Description](https://github.com/freeseawind/littleluck/wiki/%E5%8C%85%E7%BB%93%E6%9E%84%E5%92%8C%E7%BC%96%E7%A0%81%E7%BA%A6%E5%AE%9A)
+[Next：Package Structure Description](https://github.com/freeseawind/littleluck/wiki/Package-Structure-Description)
