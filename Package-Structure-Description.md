@@ -1,25 +1,25 @@
-本篇主要介绍littleluck源码包目录结构和编码约定。
+### This part describes little luck Source Package directory structure and coding conventions.
 
-## 目录说明
-| 包名                 | 描述 |
+## Package Description
+| Package              | Description |
 | :------------------- |:--------------- |
-|freeseawind.lf.basic|UI外观委托实现类目录|
-|freeseawind.lf.border|提供用于边框实现的类和接口|
-|freeseawind.lf.canvas|提供用于图形绘制的类和接口|
-|freeseawind.lf.cfg|提供用于加载外观委托和UI资源绑定的接口和类|
-|freeseawind.lf.constant|常量类目录|
-|freeseawind.lf.controller|提供如JButton这样的组件类|
-|freeseawind.lf.event|提供处理由littleluck UI组件所激发的各类事件的接口和类。|
-|freeseawind.lf.geom|提供用于二维几何形状相关的类。 |
-|freeseawind.lf.img|提供用于创建和修改图像的各种类|
-|freeseawind.lf.layout|提供用于布局实现的类|
-|freeseawind.lf.utils|工具类目录|
-|freeseawind.lf.swing|提供和观感无关的Swing扩展实现类|
-|resources/images|图片资源目录|
-|resources/i18n|国际化资源配置目录|
+|freeseawind.lf.basic|UI look and feel delegate implementation class directory.|
+|freeseawind.lf.border|It provides classes and interfaces for the realization of border.|
+|freeseawind.lf.canvas|Provided for graphics rendering classes and interfaces.|
+|freeseawind.lf.cfg|It provides interfaces and classes for loading and UI look and feel delegate resource bundle.|
+|freeseawind.lf.constant|Constant class directory.|
+|freeseawind.lf.controller|As such assemblies provide class JButton.|
+|freeseawind.lf.event|Handling various events provided by a little luck UI components and interfaces inspired clas.|
+|freeseawind.lf.geom|It provides classes for two-dimensional geometry dependent.|
+|freeseawind.lf.img|Provides classes for creating and modifying images.|
+|freeseawind.lf.layout|Layout class Directory.|
+|freeseawind.lf.utils|Tools Directory.|
+|freeseawind.lf.swing|Provide independent Swing extended class.|
+|resources/images|Image Resources Directory.|
+|resources/i18n|Internationalization Resources Directory.|
 
-## 编码约定
-* 以UI结尾的类作为外观委托类的实现，如`LuckToolTipUI.java`。
-* 以UIBundle结尾的类作为外观委托类所依赖的资源配置，如`LuckToolTipUIBundle.java`。
+## Coding Conventions
+* In the end of the class as I realized the delegate class appearance, such as`LuckToolTipUI.java`.
+* In class as the delegate class appearance depends resource Bundle end of the configuration, such as`LuckToolTipUIBundle.java`.
 
-[Next:Developers Guide](https://github.com/freeseawind/littleluck/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%95%99%E7%A8%8B)
+[Next : Developers Guide](https://github.com/freeseawind/littleluck/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%95%99%E7%A8%8B)
