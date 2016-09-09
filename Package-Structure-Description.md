@@ -22,4 +22,4 @@
 * In the end of the class as I realized the delegate class appearance, such as`LuckToolTipUI.java`.
 * In class as the delegate class appearance depends resource Bundle end of the configuration, such as`LuckToolTipUIBundle.java`.
 
-[Next : Developers Guide](https://github.com/freeseawind/littleluck/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%95%99%E7%A8%8B)
+[Next : Developers Guide](https://github.com/freeseawind/littleluck/wiki/Developers-Guide)
