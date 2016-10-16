@@ -18,7 +18,7 @@
 |resources/images|Image Resources Directory.|
 
 ## Coding Conventions
-* In the end of the class as I realized the delegate class appearance, such as`LuckToolTipUI.java`.
+* In the end of the class as UI realized the delegate class appearance, such as`LuckToolTipUI.java`.
 * In class as the delegate class appearance depends resource Bundle end of the configuration, such as`LuckToolTipUIBundle.java`.
 
 [Next : Developers Guide](https://github.com/freeseawind/littleluck/wiki/Developers-Guide)
