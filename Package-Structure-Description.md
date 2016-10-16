@@ -16,7 +16,6 @@
 |freeseawind.lf.utils|Tools Directory.|
 |freeseawind.lf.swing|Provide independent Swing extended class.|
 |resources/images|Image Resources Directory.|
-|resources/i18n|Internationalization Resources Directory.|
 
 ## Coding Conventions
 * In the end of the class as I realized the delegate class appearance, such as`LuckToolTipUI.java`.
